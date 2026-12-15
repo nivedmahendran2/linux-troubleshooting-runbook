@@ -1,34 +1,27 @@
 # linux-troubleshooting-runbook
 
-Practical Linux troubleshooting runbooks for common production incidents. Each: symptoms → checks/commands → fix → verify → prevent.
+Personal runbooks for common Linux issues I keep running into. The format is simple so I can actually use it during an incident: symptoms → diagnose → fix → verify → prevent.
 
-## What it covers
-- High CPU/load
-- Disk full / inode exhaustion
-- Service down (systemd)
-- Out of memory (OOM)
-- DNS / network connectivity issues
-- High memory usage
-- Permission denied / sudo issues
+## Runbooks
+- [High CPU / load](runbooks/high-cpu.md)
+- [Disk full / inode exhaustion](runbooks/disk-full.md)
+- [Service down (systemd)](runbooks/service-down-systemd.md)
+- [Network / DNS issue](runbooks/network-issue.md)
 
-## Tech stack
-- Markdown runbooks + Bash snippets
+## Template (for new runbooks)
+```md
+# Runbook: <issue>
 
-## Runbook template
-1. **Symptoms**
-2. **Impact / severity**
-3. **Diagnose** (commands)
-4. **Fix**
-5. **Verify**
-6. **Prevent / follow-ups**
+## Symptoms
+## Diagnose (commands)
+## Fix
+## Verify
+## Prevent
+```
 
-## Quick start
-Browse the `runbooks/` folder and use the template for new incidents.
+## Why
+When something breaks, the hard part is usually not the fix — it's remembering the right checks in the right order. Writing it down keeps the response consistent.
 
-## README outline / next
-- [ ] add runbooks/*.md per scenario
-- [ ] command cheat sheet
-- [ ] sample incident + RCA note
-
-## Resume bullet
-Authored Linux troubleshooting runbooks (CPU, disk, systemd, network, OOM) with diagnosis/fix/verify steps to standardize incident response.
+## TODO
+- add: OOM, high memory, permission denied, slow disk I/O
+- add a sample incident/RCA note
